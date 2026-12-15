@@ -15,3 +15,4 @@
 - Las tablas indexadas por tamaño `RADII/SPEEDS/POINTS` usan índices `1..3` (pequeño/mediano/grande); el índice `0` no se usa. `Asteroid.split()` devuelve dos asteroides de `size-1`; el de tamaño 1 desaparece.
 - La colisión de la nave se omite mientras es invencible (`invincible` / parpadeo al reaparecer). El disparo está limitado por `shootCooldown`.
 - UI/texto en español. `README.md` menciona potenciadores (power-ups) y un asteroide "estrella fugaz", pero el `game.js` actual solo implementa nave, balas, asteroides y partículas: no asumir que esas funciones existan salvo que se agreguen.
+- 
